@@ -1,12 +1,9 @@
 {
   "on": true,
-
   "default": "active",
-
   "domains": {
-    "leaf-lore-wr5dskq0.myshopify.com": "active"
+    "leaf-lore-wr5dskq0.myshopify.com": "revoked"
   },
-
   "message": "License Revoked",
   "sub": "Access to this store has been suspended. Please contact the developer to restore access.",
   "contact": "contactblustdio@gmail.com"
